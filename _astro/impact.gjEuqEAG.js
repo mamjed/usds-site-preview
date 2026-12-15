@@ -1,0 +1,1 @@
+import"./Footer.1bsbetdl.js";

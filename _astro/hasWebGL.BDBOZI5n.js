@@ -1,0 +1,1 @@
+var e,t=null,n=()=>{let n=typeof HTMLCanvasElement<`u`?HTMLCanvasElement.prototype.getContext:void 0;if(e!==void 0&&n===t)return e;t=n;try{let t=document.createElement(`canvas`),n=t.getContext(`webgl2`)||t.getContext(`webgl`);e=!!n,n?.getExtension?.(`WEBGL_lose_context`)?.loseContext?.()}catch{e=!1}return e};export{n as t};
