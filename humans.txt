@@ -1,0 +1,24 @@
+/* Team */
+  U.S. Digital Service
+  Technologists, designers and product people working with civil servants.
+  Founded in 2014, after the HealthCare.gov rescue.
+  Apply: the Apply page on this site (/apply/)
+
+/* Values */
+  1. Hire and empower great people.
+  2. Find the truth. Tell the truth.
+  3. Optimize for results, not optics.
+  4. Go where the work is.
+  5. Create momentum.
+  6. Design with users, not for them.
+
+/* Thanks */
+  To the civil servants we work beside, and to everyone who answered a call to serve.
+  To the office crab, who walks sideways and still ships forward.
+
+/* Site */
+  Built with: Astro
+  Hosted on: GitHub Pages
+  Content edited in: Sveltia CMS
+  Design: USWDS-informed
+  Standards: Section 508, WCAG 2.1 AA
