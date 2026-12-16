@@ -1,0 +1,1 @@
+import{t as e}from"./review-flags.DD5_Wk3w.js";var t=()=>e(`review`)===`1`;export{t};

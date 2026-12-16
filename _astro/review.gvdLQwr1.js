@@ -1,1 +1,0 @@
-import{t as e}from"./review-flags.DWiVWds6.js";var t=()=>e(`review`)===`1`;export{t};
