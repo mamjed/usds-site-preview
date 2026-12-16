@@ -1,1 +1,0 @@
-import{t as e}from"./review-flags.BU2Oqphj.js";var t=()=>e(`review`)===`1`;export{t};
