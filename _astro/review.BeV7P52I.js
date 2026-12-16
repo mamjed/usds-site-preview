@@ -1,0 +1,1 @@
+import{t as e}from"./review-flags.CRRosIsl.js";var t=()=>e(`review`)===`1`;export{t};
