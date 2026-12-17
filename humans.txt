@@ -1,5 +1,5 @@
 /* Team */
-  U.S. Digital Service
+  U.S. DOGE Service
   Technologists, designers and product people working with civil servants.
   Founded in 2014, after the HealthCare.gov rescue.
   Apply: the Apply page on this site (/apply/)
