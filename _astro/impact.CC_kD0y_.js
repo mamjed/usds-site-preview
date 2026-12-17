@@ -1,0 +1,1 @@
+import"./Footer.CVIVRqb5.js";

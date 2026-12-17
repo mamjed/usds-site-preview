@@ -1,0 +1,9 @@
+var e={path:`/sample/guides/techfar/contract-administration/quality-assurance/`,site:`techfar`,sourceUrl:`https://techfarhub.usds.gov/contract-administration/quality-assurance/`,template:`article`,title:`Quality Assurance`,h1:`Quality Assurance`,section:`Contract Administration`,parentPath:`/sample/guides/techfar/contract-administration/`,prevPath:`/sample/guides/techfar/contract-administration/subcontracting-policies-procedures/`,nextPath:`/sample/guides/techfar/contract-administration/terminating-agile-contracts/`,newestYear:null,stale:!1,stage:`contract-administration`,blocks:[{t:`h2`,id:`testing-for-quality`,text:`Testing for Quality`},{t:`h3`,id:`key-question-the-idea-of-testing-as-you-go-for-agile-software-development-seems-like-it-would-slow-the-project-down-or-create-bottlenecks-how-do-you-avoid-this`,text:`Key Question: The idea of testing as you go for Agile software development seems like it would slow the project down or create bottlenecks. How do you avoid this?`},{t:`p`,c:`Agile testing adds Quality Assurance (QA) and is implemented in the first sprint. Breaking the project into sprints allows the team to focus on the development process and give rapid, continuous feedback. Testing needs to happen early and often, instead of waiting for development to be finished. As working software is available, the testing should continue to proactively address issues and potential bugs within an application during the development cycles.`},{t:`p`,c:`**Stages of QA Process**`},{t:`ul`,items:`- Analyze Requirements
+- Plan the tests
+- Design the tests
+- Execute Tests and Report Defects
+- Run Re-Tests and Regression Tests
+- Run Release Tests`},{t:`p`,c:`**QA Values**`},{t:`ul`,items:`- Working software over comprehensive documentation
+- Customer collaboration over contract negotiation
+- Responding to change over following a plan
+- Individuals and interactions over processes and tools`}]};export{e as default};
