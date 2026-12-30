@@ -1,0 +1,67 @@
+# Planning for agile
+
+> Acquisition planning for agile: managing risk, inherently governmental work, and estimating cost with an IGCE.
+
+- Web page: https://mamjed.github.io/usds-site-preview/guides/techfar/pre-solicitation/planning-for-agile/
+- Publisher: U.S. DOGE Service
+- Last updated: 2026-12-16
+- Original: https://techfarhub.usds.gov/pre-solicitation/planning-for-agile/
+
+> - Agile software development has been successfully practiced in private industry for decades.
+> - Agile methods promote effective risk management through continuous testing and short feedback loops to identify problems earlier and improve outcomes on a recurring basis.
+
+## Agile & Risk
+
+### Key Question: Doesn’t Agile software development entail more risk?
+
+Agile software development dates back to the 1970s and has been used in private industry for many years. Its demonstrated results (shortened time to value, improved ability to adapt and change, and lowered risk of project failure) make a compelling case to adopt Agile in government digital service projects by [designing contracts](https://mamjed.github.io/usds-site-preview/guides/techfar/solicitation/contract-design/) to support these efforts.
+
+So to answer the key question here, agile involves much less risk than many naysayers believe. On the contrary, Agile software development forces problems to be identified early, limiting the scale of failure and providing time for corrective action. This cycle of problem identification and corrective action creates validated learning and enables agile teams to adapt to current conditions, whereas traditional waterfall development does not.
+
+The iterative nature of agile reduces the risk of creating digital services that do not meet the needs of end users or incorporate unnecessary features. It also avoids the risk of complete project failure, an unfortunate characteristic of waterfall development where digital services are built in a vacuum, with no validated learnings, and delivered at the end of a long performance period in a “big bang” release. Consider what is more risky: frequent design, development and testing with real users, or one long development cycle with a period of testing at the end.
+
+The bottom line: if risk is your concern, Agile development is far less risky than the traditional waterfall development methodology. Let’s look at an example from the Department of Defense.
+
+#### Use of Agile Processes by DOD’s Defense Health Service Systems to Improve Medical Readiness
+
+Starting in 2012, DOD used Agile (Scrum) processes to enhance the Defense Medical Human Resources System-internet (DMHRSi). This system helps to manage current and future medical human resources needs. DOD’s use of Agile processes resulted in:
+
+- A reduction in the average number of days required to deliver a new software release from 419 days to 58 days (representing ~87% improvement in time to market)
+- A massive reduction in Help Desk tickets by 87%
+- Increased customer satisfaction
+- Production of a better product
+
+Reference: U.S. Army Communications-Electronics Command, Spring 2014 at 48-51.
+
+### Mitigating Risk in Agile Development
+
+Multiple studies of the traditional “waterfall” process, where requirements are defined and documented in full detail before any testing or customer input is received, indicate a low rate of success and a high incidence of paying for features that are never used. This is not to say that agile development is successful by default; indeed, training and a support structure to share best practices and lessons learned within the government community must be available. The TechFAR Hub and [Digital Services Playbook](https://mamjed.github.io/usds-site-preview/guides/playbook/) are just one step. OMB, in close collaboration with the Chief Acquisition Officers Council, the Chief Information Officers Council, and the Acquisition Center of Excellence (ACE), are working to support these efforts, and new resources are released each year to help agencies do agile better.
+
+Reducing the risk of agile development requires acknowledgement from all members of the agile team that the process is cross-functional, highly interactive, and demanding of time and feedback from end users. Therefore, IPT members – the Program/Project Managers (P/PM), IT Specialists, the Contracting Officer and/or Contract Specialist, and the Contracting Officer’s Representative (COR) – should be collocated, either virtually or in person.
+
+Agile requires that the IPT learns better what the end user needs through testing and a culture that supports this approach. Therefore, P/PMs, COs, CORs, and other stakeholders need to be aware that Agile software development will not produce the final expected result with the first iteration, but instead will provide usable, working software that can be iteratively improved; it requires “touch and feel” and user feedback to get the technical features right and arrive at the final product.
+
+## Inherently Governmental Work
+
+### Key Question: FAR Subpart 7.5 states that contractors cannot perform inherently Governmental work. Because software requirements are refined after contract award, would the use of a contractor in an Agile IT development contract be considered inherently Governmental?
+
+Body: Using the contractor to provide assistance to the Government with Agile software development is not, in itself, inherently Governmental work. With Agile, the contractor provides suggestions for the system through a highly defined and disciplined process that is driven by user needs established and monitored by the Government.
+
+The use of a contractor to provide assistance to the Government with software development does not fall within the boundaries of inherently Governmental work described in OFPP Policy Letter 11-01 or FAR 7.503. Under Agile software development, the Government retains the responsibility for making decisions and managing the process; it plays a critical role in the IPT as the Product Owner by approving the specific plans for each iteration, establishing the priorities, approving the overall plan revisions reflecting the experience from completed iterations, and approving deliverables. As part of its responsibility, the Government is involved, at a minimum, at critical decision points in each sprint cycle – at the requirements development phase and sprint cycle review, but it is preferable to have daily involvement from the Government Product Owner, and frequent involvement from end-user representatives.
+
+Contractors are not involved in establishing the Product Vision or determining what overall contractual requirements are included in solicitations. They do not decide what supplies or services are acquired by the Government, which is inherently Governmental per FAR 7.503(c)(12)(i). Their focus is on helping the Government refine the software requirements (or detailed requirements) for the system through a highly defined and disciplined process that is driven by user needs established by the Government.
+
+## Agile Team Estimator and Independent Government Cost Estimate (IGCE)
+
+Download this [Agile Team Estimator](https://mamjed.github.io/usds-site-preview/guides/files/techfar/Template-IGCE-Agile-Team-Estimator.xlsx) worksheet to help anticipate the size of your contractor team and develop an Indepenedent Government Cost Estimate.
+
+### Additional resources
+
+- Agile Assessment Guide
+
+  Review GAO's best practices to evaluate your agile approach with this [Agile Assessment Guide](https://www.gao.gov/products/gao-20-590g)
+- Requirements Checklist
+
+  Review relevant policies and guidance in this [Checklist of Requirements for Federal Websites & Digital Services](https://digital.gov/resources/checklist-of-requirements-for-federal-digital-services/)
+
+Next: [Market Research](https://mamjed.github.io/usds-site-preview/guides/techfar/pre-solicitation/market-research/index.md)

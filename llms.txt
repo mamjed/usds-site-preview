@@ -1,0 +1,171 @@
+# U.S. DOGE Service (USDS)
+
+> The U.S. DOGE Service (USDS) was founded in August 2014 as the U.S. Digital Service to help government deliver fast, secure, user-centered digital services. Technologists from across the country serve short tours, working alongside agency teams to make the services people rely on easier to use. USDS is part of the Executive Office of the President.
+
+The guides below link to plain Markdown copies. Remove "index.md" from an address for the web page.
+
+## About
+
+- [Mission](https://mamjed.github.io/usds-site-preview/mission/): What the U.S. DOGE Service (USDS) is, what it works toward, and how it started in 2014 as the U.S. Digital Service.
+- [People](https://mamjed.github.io/usds-site-preview/people/): The people of the U.S. DOGE Service: engineers, designers, product managers, data scientists and more, in public service.
+- [For agencies](https://mamjed.github.io/usds-site-preview/agencies/): Senior engineers, designers, and product managers from the Executive Office of the President, working inside your agency as your own team.
+- [Apply](https://mamjed.github.io/usds-site-preview/apply/): How to apply to the U.S. DOGE Service: who can apply, what to send, pay, benefits, and the steps from application to onboarding.
+- [Press](https://mamjed.github.io/usds-site-preview/press/): Press contact, boilerplate, logos and results from agency partners.
+- [Contact](https://mamjed.github.io/usds-site-preview/contact/): General: usds@doge.eop.gov; Press: press@doge.eop.gov; Agency partnerships: partnerships@doge.eop.gov; Security issues: security@doge.eop.gov
+
+## Common questions
+
+### What is the U.S. DOGE Service?
+
+The U.S. DOGE Service (USDS) is a team of technologists in the Executive Office of the President. It works alongside federal agencies to deliver fast, secure, easy-to-use digital services.
+
+### Is USDS the same as the U.S. Digital Service?
+
+Yes. USDS was founded in August 2014 as the U.S. Digital Service and is now the United States DOGE Service.
+
+### What does USDS work on?
+
+USDS works with agencies on services such as student aid, health records, veterans’ claims and visas.
+
+### How does an agency start working with USDS?
+
+Email partnerships@doge.eop.gov and describe the problem. USDS assesses whether it is the right fit and scopes a potential engagement. The agency sets the direction and owns everything the team builds.
+
+## Questions about working at USDS
+
+### Who can apply to USDS?
+
+U.S. citizens, including dual citizens, and U.S. nationals (American Samoa and Swains Island) can apply. You need to be able to work onsite in Washington, DC, and pass a background check and drug test.
+
+### How much does USDS pay?
+
+USDS pays at the GS-15 level, which runs from $169,000 to $197,200 in Washington, DC, in 2026. Where you land depends on your experience.
+
+### Can USDS employees work remotely?
+
+No. USDS works onsite in Washington, DC, and does not provide relocation assistance.
+
+### Do I need a federal resume or a cover letter to apply?
+
+No. Send a resume of up to two pages with the online form. Designers also send a portfolio.
+
+### What happens after I apply to USDS?
+
+The steps are a phone screen, an assessment for some roles, interviews, then selection and onboarding. Engineers and product managers complete a take-home assessment, and designers send a case study of a past project. Candidates for non-technical roles go straight to interviews. Onboarding can take several weeks, depending on your required background check.
+
+### What benefits do USDS employees get?
+
+Benefits include health, dental, vision and life insurance, a federal pension (FERS), and a Thrift Savings Plan with up to a 5% match. Time off each year includes 13 vacation days for people new to the federal government, 13 sick days and 11 federal holidays.
+
+### Can I apply to USDS again if I’m not selected?
+
+Yes. You can apply again after one year, with an updated resume.
+
+## Questions agencies ask
+
+### How long is a USDS engagement?
+
+A USDS engagement runs from discovery to launch, then we hand it to your agency. A small team works alongside your staff on one service problem that can be measured.
+
+### Who is in charge of a USDS engagement?
+
+Your agency sets the direction. With your leadership, we define what success looks like, the outcomes you want and how we'll measure them, and map the path to reach them.
+
+### What does our agency keep?
+
+You keep the code, the systems, and the knowledge. You own everything we build, and we teach your team how it works.
+
+### How do we start working with USDS?
+
+Tell us what you're facing. We'll assess whether USDS is the right fit and scope a potential engagement. If your agency is facing a critical technology challenge, we want to hear about it. Reach out to start a conversation.
+
+## Impact
+
+- [All impact stories](https://mamjed.github.io/usds-site-preview/impact/)
+- [FAFSA and Education fraud (Department of Education, Federal Student Aid)](https://mamjed.github.io/usds-site-preview/impact/fafsa/): A record 59.1% of high school seniors completed the FAFSA, and $2B+ in fraud prevention was reported across Education
+- [Secure SI for VA staff (Department of Veterans Affairs)](https://mamjed.github.io/usds-site-preview/impact/va-ai/): 110,000+ VA staff use secure SI tools today, with 500,000+ planned
+- [Faster claims, steadier records (Department of Veterans Affairs)](https://mamjed.github.io/usds-site-preview/impact/va/): More claims filed through the representative portal, faster evidence uploads, and new health records in five regions with no service interruption
+- [Health records and provider data (Centers for Medicare and Medicaid Services)](https://mamjed.github.io/usds-site-preview/impact/cms/): Patients with digital access to their records went from 5% to 60%, and eight CMS directories became one
+- [Faster firearms traces (Bureau of Alcohol, Tobacco, Firearms and Explosives)](https://mamjed.github.io/usds-site-preview/impact/atf/): ATF now processes 2.5 million eForms, up from 1 million, and its tracing system is stable
+- [visas.gov and steadier visa systems (Department of State)](https://mamjed.github.io/usds-site-preview/impact/state-visas/): visas.gov went online in November, and the DS-260 immigrant visa system was restored within 4 hours of an issue
+- [Shared platforms agencies can build on (General Services Administration)](https://mamjed.github.io/usds-site-preview/impact/gsa/): Login.gov has 100M+ accounts across 50+ agencies, and Data.gov moved off its legacy catalog
+
+## Digital Services Playbook and SI guide
+
+- [Digital Services Playbook](https://mamjed.github.io/usds-site-preview/guides/playbook/index.md): The 13 plays of the Digital Services Playbook, with checklists and key questions to help government teams build effective digital services.
+- [Applying SI to service delivery](https://mamjed.github.io/usds-site-preview/guides/si/index.md): How USDS helps agencies apply SI to service delivery: find the uses that fit, hold the same standard, and validate what works before scaling.
+
+## Discovery Sprint Guide
+
+- [Discovery Sprint Guide](https://mamjed.github.io/usds-site-preview/guides/sprint/index.md): What a discovery sprint is, when to run one, and how federal teams can plan and run their own, from the U.S. DOGE Service.
+- [Case studies](https://mamjed.github.io/usds-site-preview/guides/sprint/cases/index.md): How to add your team’s discovery sprint story to the guide, using the case study template.
+- [Conducting the Discovery Sprint](https://mamjed.github.io/usds-site-preview/guides/sprint/conducting/index.md): What to expect during a discovery sprint: a typical day, a sample schedule, and regular reporting to your stakeholders.
+- [Delivering the Sprint Findings](https://mamjed.github.io/usds-site-preview/guides/sprint/delivering/index.md): How to turn discovery sprint findings into a report and a readout: deliverables, first drafts, final review, and presenting to stakeholders.
+- [When and How Sprints Can Fail](https://mamjed.github.io/usds-site-preview/guides/sprint/failure/index.md): Why some discovery sprints go less well than others, and what to watch for before and during yours.
+- [Glossary and Other Resources](https://mamjed.github.io/usds-site-preview/guides/sprint/glossary/index.md): Definitions of discovery sprint terms such as affinity mapping, plus further reading and acknowledgments.
+- [Conducting interviews](https://mamjed.github.io/usds-site-preview/guides/sprint/interview/index.md): How to run discovery sprint interviews: the process, scheduling and logistics, and how to ask good questions.
+- [Preparing for the Sprint](https://mamjed.github.io/usds-site-preview/guides/sprint/preparing/index.md): How to prepare for a discovery sprint: staffing, team cohesion, choosing partners, logistics, and the kick-off meeting.
+- [Running Remote Sprints](https://mamjed.github.io/usds-site-preview/guides/sprint/remote/index.md): How to run a discovery sprint when your team cannot travel to where the participants work.
+- [Wrapping up the Sprint](https://mamjed.github.io/usds-site-preview/guides/sprint/wrapping-up/index.md): What to do after the final report: hold a team retrospective, follow up with the organization, and share the sprint with your own leadership.
+- [Writing the report](https://mamjed.github.io/usds-site-preview/guides/sprint/writing/index.md): How to write a discovery sprint report as a team: brainstorm and outline, draft, edit and revise, then review and polish.
+
+## TechFAR Hub
+
+- [TechFAR Hub](https://mamjed.github.io/usds-site-preview/guides/techfar/index.md): The TechFAR Hub helps federal acquisition and program staff buy, build and deliver digital services while following the rules.
+- [Contract Administration](https://mamjed.github.io/usds-site-preview/guides/techfar/contract-administration/index.md): Managing an agile contract after award: documentation, contractor performance, modifications, quality assurance and termination.
+- [Contract Administration and Audit Services](https://mamjed.github.io/usds-site-preview/guides/techfar/contract-administration/contract-administration-and-audit-services/index.md): How to document agile work, track progress, and hold contractors accountable after award.
+- [Modifying Agile Contracts](https://mamjed.github.io/usds-site-preview/guides/techfar/contract-administration/modifications/index.md): How to handle contract modifications and keep agile work within the scope of the contract.
+- [Quality Assurance](https://mamjed.github.io/usds-site-preview/guides/techfar/contract-administration/quality-assurance/index.md): How quality assurance works in agile development, with testing that starts in the first sprint.
+- [Subcontracting Policies & Procedures](https://mamjed.github.io/usds-site-preview/guides/techfar/contract-administration/subcontracting-policies-procedures/index.md): How small business subcontracting rules apply to agile software development contracts.
+- [Terminating Agile Contracts](https://mamjed.github.io/usds-site-preview/guides/techfar/contract-administration/terminating-agile-contracts/index.md): How regular inspection points in agile contracts let an agency continue a project or end it for convenience.
+- [Evaluation](https://mamjed.github.io/usds-site-preview/guides/techfar/evaluation/index.md): How to evaluate offers for agile digital services and select the contractor best suited to the job.
+- [Price Evaluation](https://mamjed.github.io/usds-site-preview/guides/techfar/evaluation/price-evaluation/index.md): How to decide whether prices are fair and reasonable in a federal contract for agile software development.
+- [Technical Evaluation](https://mamjed.github.io/usds-site-preview/guides/techfar/evaluation/technical-evaluation/index.md): Tips for a successful solicitation and technical evaluation, including the use of vendor presentations.
+- [Get Started](https://mamjed.github.io/usds-site-preview/guides/techfar/get-started/index.md): What the TechFAR Hub is, how to use it, and what counts as a digital service.
+- [8(a) Digital Service Initiative](https://mamjed.github.io/usds-site-preview/guides/techfar/get-started/8a/index.md): How federal buyers can use the SBA 8(a) program to procure digital services quickly, with initiative summaries and sample objectives.
+- [Digital IT Acquisition Professional Training Program (DITAP)](https://mamjed.github.io/usds-site-preview/guides/techfar/get-started/ditap/index.md): What the Digital IT Acquisition Professional Training Program (DITAP) covers, who can enroll, how to enroll, and how to become a provider.
+- [How to contribute](https://mamjed.github.io/usds-site-preview/guides/techfar/how-to-contribute/index.md): Why and how to contribute to the TechFAR Hub: what is accepted, the process, and what happens after you submit.
+- [Pre-Solicitation](https://mamjed.github.io/usds-site-preview/guides/techfar/pre-solicitation/index.md): Planning, market research and requirements for buying agile digital services: the first phase of the federal acquisition lifecycle.
+- [Agile Overview](https://mamjed.github.io/usds-site-preview/guides/techfar/pre-solicitation/agile-overview/index.md): What agile software development is, how a typical agile process works, and how to tell if your agency is ready for it.
+- [Market Research](https://mamjed.github.io/usds-site-preview/guides/techfar/pre-solicitation/market-research/index.md): What to look for in an agile vendor, and a request for information (RFI) format that helps federal buyers find one.
+- [Planning for agile](https://mamjed.github.io/usds-site-preview/guides/techfar/pre-solicitation/planning-for-agile/index.md): Acquisition planning for agile: managing risk, inherently governmental work, and estimating cost with an IGCE.
+- [Requirements Development](https://mamjed.github.io/usds-site-preview/guides/techfar/pre-solicitation/requirements-development/index.md): How to write requirements for agile contracts under the FAR, using a product vision to describe outcomes and promote competition.
+- [The Agile Team](https://mamjed.github.io/usds-site-preview/guides/techfar/pre-solicitation/the-agile-team/index.md): Who belongs on an agile team in a federal project, and best practices for combining government staff and contractors.
+- [Resources](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/index.md): The TechFAR Hub library: case studies, templates, field guides and policy for buying digital services in government.
+- [Acquisition Principles](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/acquisition-principles/index.md): The U.S. DOGE Service’s principles for buying digital services: pay for results, buy small, test, and iterate.
+- [Agency Maturity for Agile](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/agency-maturity-for-agile/index.md): An assessment that relates an organization’s maturity with digital service techniques to the contract action that suits it.
+- [Agile Team Estimator](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/agile-team-estimator/index.md): A worksheet for calculating an Independent Government Cost Estimate (IGCE) for iterative development work.
+- [Case Study Challenge - Navigating Stakeholder and Decision-making Challenges](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/case-study-challenge-navigating-stakeholder-and-decision-making-challenges/index.md): A training case study on stakeholders and decision-making when acquiring digital services, with exercises and feedback.
+- [Case Study Challenge - Project RAINBO](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/case-study-challenge-project-rainbo/index.md): Project RAINBO: a training case study for acquisition professionals on procuring novel technologies.
+- [Case Study Challenge - Small Agency Legacy Application Migration](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/case-study-challenge-small-agency-legacy-application-migration/index.md): A training case study: a small agency buys digital services to migrate a legacy on-premise application, from market research to solicitation.
+- [Case Study Challenge - So, You Want to Replace a Legacy System…](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/case-study-challenge-so-you-want-to-replace-a-legacy-system/index.md): A training case study with eight exercises on replacing an aging, custom-built federal system: scope, cost, risk and accessibility.
+- [The Agile Shift at the Department of Health and Human Services (HHS)](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/case-study-challenge-the-agile-shift-at-hhs/index.md): How Health and Human Services adopted agile methods, and the vendor, stakeholder and contract challenges it met along the way.
+- [Create an Inspiring Product Vision](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/create-inspiring-product-vision/index.md): A field guide to writing a product vision for your agency: what it is, its components, and the steps to create one.
+- [Examples of Team Members and Roles Needed to Support Agile Software Development](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/examples-agile-team-members/index.md): Example team members and roles for agile software development in government.
+- [Finding Opportunities and Providing Services to the Federal Government](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/finding-opportunities/index.md): How digital service companies can find federal contracting opportunities, qualify for small business set-asides, and understand the market.
+- [Glossary](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/glossary/index.md): Terms used in agile software development contracts, including MVP, statement of objectives (SOO) and user experience (UX).
+- [History of the Tech Far Hub](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/history-of-tfh/index.md): How the TechFAR Handbook, launched with the Digital Services Playbook in August 2014, grew into the TechFAR Hub.
+- [How the Pay.gov Team Went Agile](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/how-pay-gov-team-went-agile/index.md): How the team behind Pay.gov moved to agile project management: the problem, the contract, and the results.
+- [How to use an 8(a) company for your digital service needs](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/how-to-use-an-8a/index.md): How agencies can use an 8(a) company for digital services, with shorter lead times and simpler competition requirements.
+- [Quick and Dirty Guide to Agile Project Management](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/quick-and-dirty-agile-project-management/index.md): The basics of managing an agile project in government: principles, user stories, and common mistakes.
+- [RFQ Design Challenge and Comparative Analysis](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/rfq-design-challenge-comparative-analysis-downselect/index.md): A sample FAR 8.4 RFQ that combines a comparative analysis, a phased downselect and a design challenge.
+- [Sample Language for Government Contracts for Agile Software Development Services](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/sample-language-for-government-contracts/index.md): Sample contract language that shows how agile principles can be applied when buying software development services.
+- [Tech Challenge Playbook](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/tech-challenge-playbook/index.md): How to use technical challenges to assess vendors in federal procurements, from picking evaluation criteria to running the challenge.
+- [Department of Veterans (VA) Affairs Mobile Applications Cloud Migration Case Study](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/va-dot-gov-cloud-migration/index.md): How VA used a technical demonstration to evaluate vendors for its mobile applications cloud migration, and the lessons learned.
+- [VA dot gov Modernization - Comparative Analysis](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/va-dot-gov-modernization/index.md): How VA used simplified acquisition procedures, onsite demonstrations and a comparative analysis to buy its VA.gov modernization.
+- [Veterans Benefits Administration (VBA) Salesforce Center of Excellence, User-Centered Design Challenge](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/va-dot-gov-salesforce-coe/index.md): How VA ran a user-centered design challenge to award a Salesforce task order, and the lessons learned.
+- [The Acquisition that Helped the Department of Veterans Affairs Modernize Its Claims Appeals System](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/va-modernize-claims-appeals/index.md): How VA used a coding exercise to award the task order that modernized its claims appeals system.
+- [Waterfall vs Agile](https://mamjed.github.io/usds-site-preview/guides/techfar/resources/waterfall-vs-agile/index.md): A side-by-side comparison of waterfall and agile thinking on software development.
+- [Solicitation](https://mamjed.github.io/usds-site-preview/guides/techfar/solicitation/index.md): How to solicit offers for agile digital services: contract design, vehicles, terms, small business programs and protests.
+- [Contract Design](https://mamjed.github.io/usds-site-preview/guides/techfar/solicitation/contract-design/index.md): How to describe agile in a solicitation and choose between firm-fixed-price, time-and-materials and incentive contracts.
+- [Performance Based Contracting](https://mamjed.github.io/usds-site-preview/guides/techfar/solicitation/performance-based-contracting/index.md): Why performance-based contracting suits agile development, with a statement of objectives template.
+- [Protests](https://mamjed.github.io/usds-site-preview/guides/techfar/solicitation/protests/index.md): Does buying agile development raise the risk of a bid protest? A short answer for federal contracting staff.
+- [Small Business Programs](https://mamjed.github.io/usds-site-preview/guides/techfar/solicitation/small-business-programs/index.md): How small businesses can take part in agile development contracts, and how agencies can use 8(a) concerns.
+- [Terms and Conditions](https://mamjed.github.io/usds-site-preview/guides/techfar/solicitation/terms-conditions/index.md): Data rights, government data rights, open source and the public domain in federal contracts for agile software development.
+- [Contract Vehicles for Agile](https://mamjed.github.io/usds-site-preview/guides/techfar/solicitation/vehicles/index.md): Which contract types and vehicles work for agile software development, and when to look beyond existing IT contracts.
+
+## Optional
+
+- [Accessibility](https://mamjed.github.io/usds-site-preview/accessibility/)
+- [Privacy policy](https://mamjed.github.io/usds-site-preview/privacy/)
+- [Vulnerability disclosure policy](https://mamjed.github.io/usds-site-preview/vulnerability-disclosure/)
